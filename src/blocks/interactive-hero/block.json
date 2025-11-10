@@ -1,0 +1,107 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "ntbs/interactive-hero",
+    "version": "1.0.0",
+    "title": "Interactive Hero",
+    "icon": "block-default",
+    "category": "text",
+    "description": "Interactive hero area with video background, text, and buttons.",
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"],
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "example": {},
+    "attributes": {
+        "blockStyle": {
+            "type": "object"
+        },
+        "bgVideo": {
+            "type": "object"
+        },
+        "videoSource": {
+            "type": "string",
+            "default": "vimeo"
+        },
+        "vimeoUrl": {
+            "type": "string",
+            "default": "https://player.vimeo.com/progressive_redirect/playback/1091731822/rendition/1080p/file.mp4?loc=external&log_user=0&signature=ea247aaccbb0e637406ded1024ddc1af7cf53e9de278a8e9f7b2cb35956d578b"
+        },
+        "customVideoType": {
+            "type": "string",
+            "default": "url"
+        },
+        "isExternalCustomUrl": {
+            "type": "boolean",
+            "default": true
+        },
+        "externalCustomVideoUrl": {
+            "type": "string",
+            "default": "https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-1080p.mp4"
+        },
+        "customVideo": {
+            "type": "string",
+            "default": ""
+        },
+        "posterImage": {
+            "type": "object"
+        },
+        "title": {
+            "type": "string"
+        },
+        "titleTag": {
+            "type": "string",
+            "default": "h1"
+        },
+        "description": {
+            "type": "string"
+        },
+        "primaryBtnText": {
+            "type": "string",
+            "default": "Explore Range"
+        },
+        "primaryBtnUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "secondaryBtnText": {
+            "type": "string",
+            "default": "See Jackets"
+        },
+        "secondaryBtnUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "tickerText": {
+            "type": "string"
+        },
+        "height": {
+            "type": "number",
+            "default": 750
+        },
+        "textColor": {
+            "type": "string",
+            "default": "#ffffff"
+        },
+        "pbtnTextColor": {
+            "type": "string"
+        },
+        "pbtnBgColor": {
+            "type": "string"
+        },
+        "sbtnTextColor": {
+            "type": "string"
+        },
+        "sbtnBgColor": {
+            "type": "string"
+        }
+    },
+    "textdomain": "bem-blocks",
+    "editorScript": ["file:./index.js", "bem-plyr"],
+    "style": ["file:./style-index.css", "bem-plyr-style"],
+    "viewScript": ["bem-plyr", "file:./view.js"]
+}

@@ -1,0 +1,121 @@
+.is-style-multi-columns {
+  column-count: 2;
+  column-gap: 3rem;
+}
+
+.is-style-multi-columns .wp-block-group-is-layout-constrained {
+  padding: 0 !important;
+}
+
+/* Full Width */
+.page-template-full-width header {
+  margin-bottom: 0 !important;
+}
+
+.page-template-full-width .site-content .main-container {
+  max-width: 100%;
+  padding: 0;
+}
+
+.wp-block-media-text.is-style-narrow .wp-block-media-text__content,
+.wp-block-media-text.is-style-narrow-right .wp-block-media-text__content {
+  max-width: 716px;
+  margin-right: auto;
+}
+
+.wp-block-media-text.is-style-narrow.has-media-on-the-right
+  .wp-block-media-text__content {
+  margin-left: auto;
+  margin-right: 0;
+  padding-left: 0rem !important;
+}
+
+.wp-block-media-text.is-style-narrow-right .wp-block-media-text__content {
+  padding-right: 0rem !important;
+}
+
+/* Container */
+.wp-block-group.is-style-container .is-layout-constrained {
+  max-width: var(--main-container);
+  padding: 0 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Post Template */
+.post-template-default.single-post .site-content .main-container {
+  max-width: 100%;
+  padding: 0;
+}
+
+.is-style-post-container {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 10px;
+}
+
+.wp-block-post-terms a {
+  display: inline-block;
+  background: #272621;
+  padding: 10px 16px;
+  color: #fff;
+}
+
+.wp-block-post-author__content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+p.wp-block-post-author__byline {
+  font-size: 1rem;
+}
+
+.wp-block-post-author {
+  position: relative;
+  padding-left: 8px;
+}
+
+.wp-block-post-author:before {
+  position: absolute;
+  left: 0;
+  width: 2px;
+  height: 14px;
+  background: #606060;
+  content: '';
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.is-style-accordion-alt .wp-block-bem-accordion-item.active .bem-accordion-head {
+    background: none;
+    color: inherit;
+}
+
+.is-style-accordion-alt .bem-accordion-content p {
+    padding-left: 0;
+}
+
+.is-style-accordion-alt .wp-block-bem-accordion-item .bem-accordion-head {
+    padding-left: 0;
+}
+
+/* mobile view */
+@media (max-width: 767px) {
+  .is-style-multi-columns {
+    column-count: 1;
+    column-gap: 0;
+  }
+
+  /* narrow */
+  .wp-block-group.is-style-narrow,
+  .wp-block-group.is-style-narrow-right {
+    margin-top: 3rem !important;
+    margin-bottom: 3rem !important;
+  }
+
+  .wp-block-media-text.is-style-narrow-right .wp-block-media-text__content {
+    padding-left: 0rem !important;
+  }
+}

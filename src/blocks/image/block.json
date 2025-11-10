@@ -1,0 +1,58 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "ntbs/image",
+    "version": "1.0.0",
+    "title": "Overlay Image",
+    "icon": "block-default",
+    "category": "text",
+    "description": "Overlay Image with hover effect.",
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"],
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "example": {},
+    "attributes": {
+        "blockStyle": {
+            "type": "object"
+        },
+        "photo": {
+            "type": "object"
+        },
+        "heading": {
+            "type": "string"
+        },
+        "headingTag": {
+            "type": "string",
+            "default": "h2"
+        },
+        "headingColor": {
+            "type": "string"
+        },
+        "linkUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "linkTarget": {
+            "type": "string",
+            "default": "_self"
+        },
+        "fitPosition": {
+            "type": "object",
+            "default": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        },
+        "containerRadius": {
+            "type": "number"
+        }
+    },
+    "textdomain": "bem-blocks",
+    "editorScript": "file:./index.js",
+    "style": "file:./style-index.css"
+}

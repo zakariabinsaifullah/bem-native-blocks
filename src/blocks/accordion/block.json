@@ -1,0 +1,37 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "bem/accordion",
+    "version": "1.0.0",
+    "title": "Accordion",
+    "icon": "block-default",
+    "category": "text",
+    "description": "A simple accordion block.",
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"],
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "example": {},
+    "attributes": {
+        "headingTag": {
+            "type": "string",
+            "default": "h3"
+        },
+        "keepAllInitiallyClosed": {
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "providesContext": {
+        "headingTag": "headingTag"
+    },
+    "textdomain": "bem-blocks",
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./index.css",
+    "style": "file:./style-index.css",
+    "viewScript": ["file:./view.js", "jquery"]
+}

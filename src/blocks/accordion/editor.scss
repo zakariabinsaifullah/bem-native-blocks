@@ -1,0 +1,21 @@
+.bem-accordion-content {
+    max-height: 100% !important;
+    display: block !important;
+}
+
+.bem-accordion-icon .bem-plus {
+    opacity: 0 !important;
+    transform: rotate(90deg);
+}
+
+.bem-accordion-icon .bem-minus {
+    opacity: 1 !important;
+    transform: rotate(0deg);
+}
+
+.is-style-accordion-alt.wp-block-bem-accordion {
+    .bem-accordion-head {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
